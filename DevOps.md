@@ -1,1 +1,0 @@
-[[text](url)](https://chatgpt.com/share/69bf9f55-3c08-8007-b92c-e78a3d42c3b7)
