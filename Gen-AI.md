@@ -1,0 +1,1 @@
+[[text](url)](https://chatgpt.com/g/g-p-695e85c232dc8191921dee860184b423-gen-ai-for-cloud-devops/project)
